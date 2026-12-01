@@ -154,6 +154,8 @@ def figure6():
     return f
 
 if __name__=="__main__":
+    if not DATA.is_dir():
+        raise SystemExit("The optional main-figure plots require the figure_data/ folder. See the README for input access.")
     OUT.mkdir(exist_ok=True)
     for number,plot in ((2,figure2),(6,figure6)):
         fig=plot()

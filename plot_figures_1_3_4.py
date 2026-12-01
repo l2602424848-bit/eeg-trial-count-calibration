@@ -311,6 +311,8 @@ def figure3(folder):
 
 
 if __name__ == "__main__":
+    if not DATA.is_dir():
+        raise SystemExit("The optional main-figure plots require the figure_data/ folder. See the README for input access.")
     OUT.mkdir(exist_ok=True)
     for number, build in ((1, figure1), (3, figure3), (4, figure4)):
         fig = build(DATA)

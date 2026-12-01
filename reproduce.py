@@ -119,6 +119,12 @@ if __name__=="__main__":
     parser.add_argument("--plots",action="store_true",help="render S1 and S2 after all numeric checks pass")
     args=parser.parse_args()
     meta=json.loads((HERE/"manifest.json").read_text(encoding="utf-8"))
+    required = [DATA / name for name in meta["data_sha256"]]
+    required += [REF / name for name in ("key_results.json", "transfer_matrix.csv",
+                                          "heldout_levels.csv", "heldout_paired_contrasts.csv")]
+    missing = [path.relative_to(HERE).as_posix() for path in required if not path.is_file()]
+    if missing:
+        parser.error("Missing inputs: " + ", ".join(missing) + ". download and extract the named reproduction ZIP from https://github.com/l2602424848-bit/eeg-trial-count-calibration/releases/latest.")
     for f,h in meta["data_sha256"].items():
         assert sha256((DATA/f).read_bytes()).hexdigest()==h,f
     expected=json.loads((REF/"key_results.json").read_text(encoding="utf-8"))
