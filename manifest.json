@@ -1,0 +1,38 @@
+{
+  "kind": "Derived numeric inputs for reproducing selected reported analyses",
+  "unit": "concept ID; separate participant/split counts are already aggregated where documented",
+  "data_sha256": {
+    "s1_transfer_by_concept.npz": "883b2c1d7f4f809083a9e7124d948e326064edb93b19e4eeed89dacfc460c549",
+    "s2_locked_paths_by_concept.npz": "63906c1d9143b2d48e3820cb0db477b50c36da83461cb47b8ca4f0e773eb4154",
+    "table1_source.csv": "2cf225b7cabd67049855de8976480bdd73af974743a21be5dc4c21a983ddbbf4",
+    "table2_paired_by_concept.npz": "bd3163c232d23d3bed38ca945074812d528a9873525042128adec2dc450de9e7",
+    "table5_holdout_cost_by_concept.npz": "24fd5ad8a5342b812100f9495af62c0b3bdd163405c85e29fa551e24e39a27e3"
+  },
+  "datasets": {
+    "THINGS-EEG2": "https://ww2.nemar.org/dataset/nm000232",
+    "Alljoined-1.6M": "https://huggingface.co/datasets/Alljoined/Alljoined-1.6M"
+  },
+  "main_figure_data_sha256": {
+    "figure_data/budget_and_baselines_summary.csv": "f0b7fed8f92d88dc1a88c6e2eca561f1a6f0fae55bbfd060cf15307d8ef937d5",
+    "figure_data/budget_comparisons.csv": "500c58d0276d1d9c7ef7bd103bc488db7b2af0ff1527d4da69efd28d31e27917",
+    "figure_data/direct_temperatures.csv": "fefc420f5eca158436dfccf893442c772edadbf208c2449d5436f27110cf40f5",
+    "figure_data/eeg_epochs_display.npz": "532d808f5f3f061cfa41a17ec0629036ff42f4dc38fd838132f9771f23fb7f71",
+    "figure_data/heldout_levels.csv": "058f4cb8c56dea17b25f308f637fe30da0b9ddd99f24f1ec35a71bb428d15a6e",
+    "figure_data/mixed_counts.csv": "34edbd6dbd899248bade47b4caa2927f848f0a3f0246a3a24ab04a283b2b20c4",
+    "figure_data/normalized_variance.csv": "d697be62a7ae75b2d666200b9dbb5108722db9e8afaa2734ca7ce2544ead5c86",
+    "figure_data/retrieval_case_scores.csv": "5d15eec1824c95e484330b662f932e0fba9775c03170f7431c050609c80db8a2",
+    "figure_data/retrieval_cases.json": "0c70794e79322a6fbcc9bb40a383864b2b153b48bf3e90402130df314980b78b",
+    "figure_data/thumbnails/32_0.png": "1246e689fdee59baa994f1790240f7829aa97f560a8528632884fd60f6c99ea9",
+    "figure_data/thumbnails/32_1.png": "768ab7dc26d98936f51ca1d5c9f39109da95b7a8d21225fb43e9408d06d00ff4",
+    "figure_data/thumbnails/32_2.png": "b07c3d084d326b692e1cc0096cd309a1f6d5af680172f02192e203f6618fa6cd",
+    "figure_data/thumbnails/32_3.png": "1246e689fdee59baa994f1790240f7829aa97f560a8528632884fd60f6c99ea9",
+    "figure_data/thumbnails/81_0.png": "bef02581b22e8af21c7db52c54bfffd743fe318b76712302a71fd2ffa50bdc27",
+    "figure_data/thumbnails/81_1.png": "bef02581b22e8af21c7db52c54bfffd743fe318b76712302a71fd2ffa50bdc27",
+    "figure_data/thumbnails/81_2.png": "9d6f886ad10ea6c6b637fb02f06c3a9d3d1b88d43d957a9900d5176ced4fe340",
+    "figure_data/thumbnails/81_3.png": "f30790df634ced913ec2461f7cfef069afd959bcca17e5e93f0c4749b3024dd7",
+    "figure_data/thumbnails/81_4.png": "b07c3d084d326b692e1cc0096cd309a1f6d5af680172f02192e203f6618fa6cd",
+    "figure_data/thumbnails/81_5.png": "36f317678077f044efd45fd56a8ddcd2cabfdef2d372911eb0b6abd4805c43b9",
+    "figure_data/trajectory_source.csv": "c5a98d36971be28ad3a2f2a61833c6e67c6b8060950ec212c68d64f97af2e91d",
+    "figure_data/transfer_matrix.csv": "83b2e54064a65cc981212e4cd4d14a16237e6545dcac6913f60a42d69b344d61"
+  }
+}
